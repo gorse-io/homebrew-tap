@@ -8,6 +8,7 @@ class Goat < Formula
   depends_on "go" => :build
   depends_on "binutils"
   depends_on "llvm"
+  depends_on :macos
 
   def install
     system "go", "build", *std_go_args(ldflags: "-s -w")
