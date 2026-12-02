@@ -1,10 +1,10 @@
 class GorseCli < Formula
   desc "Command-line tool for Gorse cluster management"
   homepage "https://github.com/gorse-io/cli"
-  url "https://github.com/gorse-io/cli/releases/download/v0.5.11/gorse-cli_darwin_arm64",
+  url "https://github.com/gorse-io/cli/releases/download/v0.5.12/gorse-cli_darwin_arm64",
       using: :nounzip
-  version "0.5.11"
-  sha256 "35dc7cf6254c5b0893275063c71c7f8be002e164189f2c684d0c20f545addae6"
+  version "0.5.12"
+  sha256 "23666cbca992758b8a0c1e4e85864f5c77381db77811acb37a6f23dd6ac6cb43"
   license "Apache-2.0"
 
   depends_on arch: :arm64
