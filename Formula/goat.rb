@@ -1,8 +1,8 @@
 class Goat < Formula
   desc "Go assembly transpiler for C programming language"
   homepage "https://github.com/gorse-io/goat"
-  url "https://github.com/gorse-io/goat/archive/refs/tags/v0.2.3.tar.gz"
-  sha256 "f291a448048a44bed2743f52a90d37d7703a948d83dc6e033dab10258d7b4fb0"
+  url "https://github.com/gorse-io/goat/archive/refs/tags/v0.2.4.tar.gz"
+  sha256 "3972628ba8745fc4668f6982a05cf325d32ea4916a3129e3c8b82bb775554b16"
   license "Apache-2.0"
 
   depends_on "go" => :build
